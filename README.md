@@ -1,9 +1,9 @@
 # Super Mario Engine — EL2003 COAL Semester Project
 
 ## Team Members & Module Allocation
-- **Student 1 (25F-0800):** [M.Imran] — Modules 1, 2, 3, 14, 15
-- **Student 2 (25F-0707):** [Rana Saad] — Modules 4, 5, 6, 13
-- **Student 3 (25F-0769):** [Shahzaib Awan] — Modules 7, 8, 9, 10, 11, 12
+- **Student 1 (Roll No.):** [Replace with name & roll no.] — Modules 1, 2, 3, 14, 15
+- **Student 2 (Roll No.):** [Replace with name & roll no.] — Modules 4, 5, 6, 13
+- **Student 3 (Roll No.):** [Replace with name & roll no.] — Modules 7, 8, 9, 10, 11, 12
 
 ## Build & Run Steps (NASM + DOSBox)
 1. Assemble into a `.COM` binary using NASM:
