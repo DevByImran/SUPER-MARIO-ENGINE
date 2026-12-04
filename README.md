@@ -1,7 +1,7 @@
 # Super Mario Engine — EL2003 COAL Semester Project
 
 ## Team Members & Module Allocation
-- **Student 1 (Roll No.):** [Replace with name & roll no.] — Modules 1, 2, 3, 14, 15
+- **Student 1 (Roll No.):** 25F-0707 RANA SAAD  — Modules 1, 2, 3, 14, 15
 - **Muhammad Shahzaib Awan (25F-0769) — Modules 4, 5, 6, 13
 - **Student 3 (Roll No.):** [Replace with name & roll no.] — Modules 7, 8, 9, 10, 11, 12
 
